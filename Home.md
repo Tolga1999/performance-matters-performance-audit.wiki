@@ -19,6 +19,7 @@ De volgende metrics heb ik geanalyseerd:
 - Total Blocking Time (TBT): TBT meet de totale hoeveelheid tijd dat een pagina is geblokkeerd om te reageren op gebruikersinvoer, zoals muisklikken, tikken op het scherm of indrukken van het toetsenbord.
 
 ### Verbeteren van de metrics
+- LCP
 - CLS
 - FCP
 - SI
@@ -43,5 +44,14 @@ De volgende metrics heb ik geanalyseerd:
  - Verminder de uitvoeringstijd van JavaScript
 
 ## Metric verbeterpunten
+- LCP: Verminder ongebruikt JavaScript en stel het laden van scripts uit totdat ze nodig zijn om het aantal bytes dat wordt verbruikt door netwerkactiviteit te verminderen.
+
+- CLS
+
+- FCP: Het verkleinen van JavaScript-bestanden kan de grootte van de payload en de parseertijd van scripts verminderen.
+
+- SI
+
+- TBT: Overweeg om de tijd die wordt besteed aan het ontleden, compileren en uitvoeren van JS te verminderen. Mogelijk helpt het leveren van kleinere JS-payloads hierbij.
 
 
