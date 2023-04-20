@@ -10,10 +10,19 @@ De volgende metrics heb ik geanalyseerd:
 
 - Largest Contentful Paint (LCP): De Largest Contentful Paint (LCP) rapporteert de weergavetijd van de grootste afbeelding of het grootste tekstblok dat zichtbaar is in de viewport, ten opzichte van het moment waarop de pagina voor het eerst werd geladen.
 
-- Cumulative Layout Shift (CLS)
-- First Contentful Paint (FCP)
-- Speed Index (SI)
-- Total Blocking Time (TBT)
+- Cumulative Layout Shift (CLS): CLS is een maatstaf voor de grootste reeks van lay-outverschuivingsscores voor elke onverwachte lay-outverschuiving die optreedt gedurende de gehele levensduur van een pagina.
+
+- First Contentful Paint (FCP): De First Contentful Paint (FCP)-metriek meet de tijd vanaf het moment dat de pagina begint te laden tot het moment waarop een deel van de inhoud van de pagina op het scherm wordt weergegeven.
+
+- Speed Index (SI): Speed ​​Index meet hoe snel inhoud visueel wordt weergegeven tijdens het laden van de pagina.
+
+- Total Blocking Time (TBT): TBT meet de totale hoeveelheid tijd dat een pagina is geblokkeerd om te reageren op gebruikersinvoer, zoals muisklikken, tikken op het scherm of indrukken van het toetsenbord.
+
+### Verbeteren van de metrics
+- CLS
+- FCP
+- SI
+- TBT
 
 ## Opportunities en Diagnostics
 
