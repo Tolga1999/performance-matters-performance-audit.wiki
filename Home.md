@@ -46,11 +46,11 @@ De volgende metrics heb ik geanalyseerd:
 ## Metric verbeterpunten
 - LCP: Verminder ongebruikt JavaScript en stel het laden van scripts uit totdat ze nodig zijn om het aantal bytes dat wordt verbruikt door netwerkactiviteit te verminderen.
 
-- CLS
+- CLS: **Geen verbeterpunten.**
 
 - FCP: Het verkleinen van JavaScript-bestanden kan de grootte van de payload en de parseertijd van scripts verminderen.
 
-- SI
+- SI: **Geen verbeterpunten.**
 
 - TBT: Overweeg om de tijd die wordt besteed aan het ontleden, compileren en uitvoeren van JS te verminderen. Mogelijk helpt het leveren van kleinere JS-payloads hierbij.
 
