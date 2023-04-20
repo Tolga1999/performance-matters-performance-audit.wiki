@@ -25,6 +25,22 @@ De volgende metrics heb ik geanalyseerd:
 - TBT
 
 ## Opportunities en Diagnostics
+### Opportunities
+ - Verminder niet gebruikte JS
+ - Schakel tekstcompressie in
+ - Geef verouderde JavaScript niet weer aan moderne browsers
+ - Geef afbeeldingen het juiste formaat
+ - JavaScript verkleinen
+ - Serveer afbeeldingen in next-gen formaten
+
+### Diagnostics
+ - De grootste Contentful Paint-afbeelding werd lui geladen
+ - Maakt geen gebruik van passieve luisteraars om de scrolprestaties te verbeteren
+ - Vermijd document.write()
+ - Serveer statische activa met een efficiënt cachebeleid
+ - Minimaliseer het werk van de hoofdthread
+ - Vermijd een buitensporige DOM-grootte
+ - Verminder de uitvoeringstijd van JavaScript
 
 ## Metric verbeterpunten
 
