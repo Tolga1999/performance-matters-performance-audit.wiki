@@ -19,7 +19,7 @@ De volgende metrics heb ik geanalyseerd:
 - Total Blocking Time (TBT): TBT meet de totale hoeveelheid tijd dat een pagina is geblokkeerd om te reageren op gebruikersinvoer, zoals muisklikken, tikken op het scherm of indrukken van het toetsenbord.
 
 ## Opportunities en Diagnostics
-### Opportunities
+### Opportunities (meetbaar in secondes)
  - Verminder niet gebruikte JS
  - Schakel tekstcompressie in
  - Geef verouderde JavaScript niet weer aan moderne browsers
